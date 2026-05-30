@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+<html>
+    <head>
+
+    <title>Personal Profile Form</title>
+
+    <style>
+
+        body{
+            font-family: Times New Roman;
+            background: #ffe6f0;
+            margin:0;
+            padding:0;
+        }
+
+        .container{
+            width:450px;
+            margin:50px auto;
+            background:#f3e6ff;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0px 5px 20px rgba(0,0,0,0.3);
+        }
+
+        h1{
+            text-align:center;
+            color:#000000;
+        }
+
+        label{
+            display:block;
+            margin-top:15px;
+            font-weight:bold;
+        }
+
+        input[type=text], textarea{
+            width:100%;
+            padding:12px;
+            margin-top:5px;
+            border-radius:10px;
+            border:1px solid #ccc;
+        }
+
+        textarea{
+            resize:none;
+        }
+
+        input[type=submit]{
+            width:100%;
+            padding:12px;
+            margin-top:20px;
+            background:#cce5ff;
+            color:black;
+            border:none;
+            border-radius:10px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        input[type=submit]:hover{
+            background:#b3d9ff;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Personal Profile</h1>
+
+    <form action="ProfileController" method="post">
+
+        <label>Full Name</label>
+        <input type="text" name="fullname">
+
+        <label>Student ID</label>
+        <input type="text" name="studentid">
+
+        <label>Academic Program</label>
+        <input type="text" name="program">
+
+        <label>Email</label>
+        <input type="text" name="email">
+
+        <label>Hobbies</label>
+        <input type="text" name="hobbies">
+
+        <label>Professional Bio</label>
+        <textarea name="bio" rows="5"></textarea>
+
+        <input type="submit" value="Create Profile">
+
+    </form>
+
+</div>
+
+</body>
+</html>
